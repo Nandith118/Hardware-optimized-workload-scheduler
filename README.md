@@ -31,7 +31,7 @@ This gives the scheduler two properties at once: near zero overhead on the commo
 
 Benchmarked on a 13th Gen Intel Core i7-1355U (12 logical threads), using Go's built in benchmarking framework, averaged over tens of millions of iterations per test.
 
-![Benchmark Results](./benchmark_results.png)
+
 
 | Component | Strategy | Time / Operation | Improvement |
 |---|---|---|---|
@@ -40,7 +40,11 @@ Benchmarked on a 13th Gen Intel Core i7-1355U (12 logical threads), using Go's b
 | Queue Synchronization | Standard `sync.Mutex` | 23.00 ns/op | baseline |
 | Queue Synchronization | **Lock free CAS (this project)** | **14.84 ns/op** | **~1.5x faster** |
 
+
+
 <img width="943" height="320" alt="WhatsApp Image 2026-07-03 at 8 25 04 PM" src="https://github.com/user-attachments/assets/9280eeb9-9fc7-4402-bf87-366c8cf025cf" />
+
+
 
 **Takeaway:** Under simulated concurrent traffic, single task scheduling overhead dropped from 53.52 ns to 19.28 ns per decision, a measurable, reproducible speedup with zero correctness regressions (all benchmarks pass with no deadlocks or race conditions).
 
