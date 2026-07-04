@@ -58,7 +58,7 @@ Benchmarked on a 13th Gen Intel Core i7-1355U (12 logical threads), using Go's b
 ## How to Run the Benchmarks
 
 ```
-git clone https://github.com/<your-username>/hardware-optimized-workload-scheduler.git
+git clone https://github.com/Nandith118/Hardware-optimized-workload-scheduler.git
 cd hardware-optimized-workload-scheduler
 go test -bench="." -run="^$"
 ```
