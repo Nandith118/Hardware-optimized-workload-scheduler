@@ -36,9 +36,9 @@ Benchmarked on a 13th Gen Intel Core i7-1355U (12 logical threads), using Go's b
 | Component | Strategy | Time / Operation | Improvement |
 |---|---|---|---|
 | Workload Prediction | Traditional floating-point | 53.52 ns/op | baseline |
-| Workload Prediction | **Integer scaled (this project)** | **19.28 ns/op** | **~2.7x faster** |
+| Workload Prediction | **Integer scaled (my project)** | **19.28 ns/op** | **~2.7x faster** |
 | Queue Synchronization | Standard `sync.Mutex` | 23.00 ns/op | baseline |
-| Queue Synchronization | **Lock free CAS (this project)** | **14.84 ns/op** | **~1.5x faster** |
+| Queue Synchronization | **Lock free CAS (my project)** | **14.84 ns/op** | **~1.5x faster** |
 
 
 
